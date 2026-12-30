@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 默认不预勾选任何应用；装好后在 LSPosed 模块页手动/批量勾选目标 App -->
+    <string-array name="scope" />
+</resources>
